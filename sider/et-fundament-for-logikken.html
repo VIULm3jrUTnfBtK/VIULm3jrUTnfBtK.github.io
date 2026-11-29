@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Et fundament for logikken</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap">
-<link rel="icon" href="favicon.ico" sizes="48x48">
-<link rel="icon" type="image/png" href="icon-192.png" sizes="192x192">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" href="../assets/icons/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" href="../assets/icons/icon-192.png" sizes="192x192">
+<link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon.png">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
 <script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
 <script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
@@ -29,18 +29,18 @@ window.addEventListener("DOMContentLoaded", function () {
   });
 });
 </script>
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="../assets/css/style.css">
 </head>
 <body>
 <header class="site-header band">
   <div class="wrap">
-    <a class="site-name glow" href="index.html">Erindringer</a>
+    <a class="site-name glow" href="../index.html">Erindringer</a>
   </div>
 </header>
 
 <main class="text band">
   <div class="wrap">
-    <a class="button back" href="index.html">← Erindringer</a>
+    <a class="button back" href="../index.html">← Erindringer</a>
     <h1>Et fundament for logikken</h1>
     <time datetime="2023-9">September 2023</time>
     <div class="rule"></div>
@@ -158,12 +158,12 @@ window.addEventListener("DOMContentLoaded", function () {
 </li>
 <li data-l="4.">\(A \wedge B \vdash ((A \wedge B) \to A) \wedge ((A \wedge B) \to B)\), dvs. et diagram:
 <div class="diagram">
-<img class="dg" src="diagrams/d0.svg" width="164" alt="Diagram">
+<img class="dg" src="../assets/diagrams/d0.svg" width="164" alt="Diagram">
 </div>
 </li>
 <li data-l="5.">\((A \vee B) \vdash (A \to (A \vee B) \wedge (B \to (A \vee B))\), dvs. et diagram:
 <div class="diagram">
-<img class="dg" src="diagrams/d1.svg" width="164" alt="Diagram">
+<img class="dg" src="../assets/diagrams/d1.svg" width="164" alt="Diagram">
 </div>
 </li></ul>
 </li>
@@ -182,7 +182,7 @@ window.addEventListener("DOMContentLoaded", function () {
 </li>
 <li>\(\Log\) har en motsigelse dersom \(\Log\) er ekvivalent til den trivielle kategorien hvor objektene er den trivielle påstanden og morfiene er \(\id_\emptyset\). Den trivielle kategorien:
 <div class="diagram">
-<img class="dg" src="diagrams/d2.svg" width="85" alt="Diagram">
+<img class="dg" src="../assets/diagrams/d2.svg" width="85" alt="Diagram">
 </div>
 </li></ol>
 </li>
@@ -229,7 +229,7 @@ window.addEventListener("DOMContentLoaded", function () {
 </li></ul>
 </div>
 <div class="sub">
-<img class="dg" src="diagrams/d3.svg" width="215" alt="Diagram">
+<img class="dg" src="../assets/diagrams/d3.svg" width="215" alt="Diagram">
 </div>
 </figure>
 <ol>
@@ -244,7 +244,7 @@ window.addEventListener("DOMContentLoaded", function () {
 </li>
 <li>Inverterbare 2-morfier er på formen:
 <div class="diagram">
-<img class="dg" src="diagrams/d4.svg" width="138" alt="Diagram">
+<img class="dg" src="../assets/diagrams/d4.svg" width="138" alt="Diagram">
 </div>
 </li>
 <li>Et (fullstendig) bevis kan ikke formuleres i en 1-kategori.
@@ -270,7 +270,7 @@ window.addEventListener("DOMContentLoaded", function () {
 </li></ul>
 </div>
 <div class="sub">
-<img class="dg" src="diagrams/d5.svg" width="304" alt="Diagram">
+<img class="dg" src="../assets/diagrams/d5.svg" width="304" alt="Diagram">
 </div>
 </figure>
 <ol>
@@ -293,13 +293,13 @@ window.addEventListener("DOMContentLoaded", function () {
 \[\Lambda^n_i[m] := \{\alpha \in \text{Hom}_{\Delta}([m], [n]) : [n] \not\subseteq \alpha(m) \cup \{i\}\}.\]
 <figure class="fig">
 <div class="sub">
-<img class="dg" src="diagrams/d6.svg" width="168" alt="Diagram">
+<img class="dg" src="../assets/diagrams/d6.svg" width="168" alt="Diagram">
 </div>
 <div class="sub">
-<img class="dg" src="diagrams/d7.svg" width="168" alt="Diagram">
+<img class="dg" src="../assets/diagrams/d7.svg" width="168" alt="Diagram">
 </div>
 <div class="sub">
-<img class="dg" src="diagrams/d8.svg" width="168" alt="Diagram">
+<img class="dg" src="../assets/diagrams/d8.svg" width="168" alt="Diagram">
 </div>
 </figure>
 </li>
@@ -320,7 +320,7 @@ window.addEventListener("DOMContentLoaded", function () {
 </li>
 <li>En påstand \(X\) er bevisbar dersom
 <div class="diagram">
-<img class="dg" src="diagrams/d9.svg" width="133" alt="Diagram">
+<img class="dg" src="../assets/diagrams/d9.svg" width="133" alt="Diagram">
 </div>
 er et diagram i \(\Log\).
 <ol>
@@ -343,7 +343,7 @@ er et diagram i \(\Log\).
 <li>Et slikt rammeverk er selv et formelt system.
 </li></ol>
 </li></ol>
-    <p class="foot"><a class="button" href="index.html">← Erindringer</a></p>
+    <p class="foot"><a class="button" href="../index.html">← Erindringer</a></p>
   </div>
 </main>
 </body>

@@ -3,7 +3,8 @@ const SIDER = [
   { tittel: "De Ti Filosofiske Bud", fil: "de-ti-filosofiske-bud.html" },
   { tittel: "En logisk reise", fil: "en-logisk-reise.html" },
   { tittel: "Et fundament for logikken", fil: "et-fundament-for-logikken.html" },
-  { tittel: "Slik jeg ser det", fil: "slik-jeg-ser-det.html" }
+  { tittel: "Slik jeg ser det", fil: "slik-jeg-ser-det.html" },
+  { tittel: "Glemmeboka", fil: "glemmeboka.html" }
 ];
 
 const INNLEGG = [

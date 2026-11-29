@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Et fundament for logikken</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" href="icon-192.png" sizes="192x192">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
+<script>
+window.addEventListener("DOMContentLoaded", function () {
+  if (!window.renderMathInElement) return;
+  renderMathInElement(document.body, {
+    delimiters: [
+      { left: "\\[", right: "\\]", display: true },
+      { left: "\\(", right: "\\)", display: false }
+    ],
+    macros: {
+      "\\Log": "\\mathbf{\\mathcal{L}og}",
+      "\\from": "\\colon",
+      "\\id": "\\mathrm{id}",
+      "\\hdots": "\\ldots"
+    },
+    throwOnError: false
+  });
+});
+</script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header band">
+  <div class="wrap">
+    <a class="site-name glow" href="index.html">Erindringer</a>
+  </div>
+</header>
+
+<main class="text band">
+  <div class="wrap">
+    <a class="button back" href="index.html">← Erindringer</a>
+    <h1>Et fundament for logikken</h1>
+    <time datetime="2023-9">September 2023</time>
+    <div class="rule"></div>
+<ol class="logikk par">
+<li>Innsikt i <em>verden</em> uttrykkes som sannheter.
+<ol>
+<li>Innsikt er a priori-kunnskap.
+</li>
+<li>Erkjennerlser er en form for innsikt.
+</li>
+<li>Sannhet skildrer verden.
+</li>
+<li>Man er ikke noe mer enn innsikten man innehar.
+</li></ol>
+</li>
+<li>Sannhet er subjektiv.
+<ol>
+<li>Sannhet formuleres som påstander.
+</li>
+<li>Sannhet overføres mellom observatører som bevisbare påstander.
+<ol>
+<li>En påstand er sann for observatøren dersom den er sann i referansesystemet deres.
+</li>
+<li>En sannhet er objektiv dersom den er sann for alle observatører.
+</li>
+<li>Personer er observatører.
+</li>
+<li>(Rasjonale) referansesystemer er formelle systemer.
+</li></ol>
+</li>
+<li>En påstand må bevises i et formelt system.
+</li>
+<li>Et fremlagt bevis er ikke nødvendigvis korrekt.
+<ol>
+<li>Et bevis er korrekt dersom alle innvendiger kan besvares.
+</li>
+<li>Fremleggeren av bevis har bevisbyrden.
+</li></ol>
+</li>
+<li>Ikke alle påstander er sanne.
+</li>
+<li>En bevisbar påstand er sann.
+<ol>
+<li>Ikke alle sanne påstander er bevisbare (Gödels ufullstendighetsteorem).
+</li></ol>
+</li>
+<li>En sann påstand vil for alltid være sann.
+</li>
+<li>Bevis må underbygges av metabevis.
+<ol>
+<li>Ethvert bevis benytter inferens.
+<ol>
+<li>Et bevis er en deduksjon.
+</li>
+<li>En deduksjon benytter implikasjon.
+</li>
+<li>En implikasjon er ikke objekt (som derfor ikke kan bevises), men et metaobjekt.
+</li>
+<li>En implikasjon må studeres i et metasystem der det er objektene. Morfiene i en slik kategori er inferenspåstander, dvs. implikasjon mellom implikasjoner, eller metaimplikasjoner.
+</li>
+<li>Bevis krever at inferens er bevisbart, noe som krever et metabevis.
+</li></ol>
+</li>
+<li>En inferens kan betviles.
+<ol>
+<li>Tvil er et metakonsept.
+</li>
+<li>Innvendingen «Hvorfor det?» er en manifestering av tvil.
+</li>
+<li>Tvil må adresseres i et metasystem.
+</li>
+<li>Et motsvar til tvil kan betviles.
+</li>
+<li>Tvil kan betviles.
+</li></ol>
+</li></ol>
+</li>
+<li>Den trivielle påstanden \(\emptyset\) er sann.
+<ol>
+<li>En <strong>tautologi</strong> er en deduksjon fra den trivielle påstanden.
+</li>
+<li>En sann påstand deduseres fra den trivielle påstanden.
+<ol>
+<li>Sanne påstander er tautologier.
+</li></ol>
+</li>
+<li>Tautologier er innholdsløse.
+<ol>
+<li>Tautologier kan ikke overføre informasjon.
+</li>
+<li>Innsikt i verden kan ikke overføres mellom observatører.
+</li></ol>
+</li>
+<li>Logikk er en studie av tautologier.
+</li></ol>
+</li></ol>
+</li>
+<li>Et logisk system er en <strong>kategori</strong> med høyere ordens morfier.
+<ol>
+<li>Et logisk system er et formelt system med en mengde aksiomer.
+</li>
+<li>La \(\Log\) være en kategori der objektene er påstander og morfiene er implikasjoner. Anta at \(\Log\) er et aksiomatisk system med aksiomer gitt ved en distingvert klasse objekter \(\mathcal{A}.\)
+<ol>
+<li>Et (\(I\)-indeksert) diagram i \(\Log\) er en funktor \(I \to \Log\), der \(I\) er en underkategori av kategorien av mengder (kalt indekskategorien).
+</li>
+<li>\(\Log\) er utstyrt med 3 operasjoner, <strong>negasjon</strong> \(\neg \from P \mapsto \neg P\), <strong>konjugasjon</strong> \(\wedge \from (A, B) \mapsto A \wedge B\) og <strong>disjunksjon</strong> \(\vee \from (A, B) \mapsto A \vee B\) slik at
+<ul class="lbl">
+<li data-l="0.">\(\neg (A \land B) = \neg A \vee \neg B,\)
+</li>
+<li data-l="1.">\(\neg (A \vee B) = \neg A \wedge \neg B,\)
+</li>
+<li data-l="2.">\((X \wedge Y) \vee Z = (X \vee Z) \wedge (Y \vee Z),\)
+</li>
+<li data-l="3.">\((X \vee Y) \wedge Z = (X \wedge Z) \vee (Y \wedge Z).\)
+</li>
+<li data-l="4.">\(A \wedge B \vdash ((A \wedge B) \to A) \wedge ((A \wedge B) \to B)\), dvs. et diagram:
+<div class="diagram">
+<img class="dg" src="diagrams/d0.svg" width="164" alt="Diagram">
+</div>
+</li>
+<li data-l="5.">\((A \vee B) \vdash (A \to (A \vee B) \wedge (B \to (A \vee B))\), dvs. et diagram:
+<div class="diagram">
+<img class="dg" src="diagrams/d1.svg" width="164" alt="Diagram">
+</div>
+</li></ul>
+</li>
+<li>En påstand \(P\) er <strong>bevisbar</strong> i \(\Log\) dersom det finnes en komposisjon av morfier fra et objekt i \(\mathcal{A}\) til \(P.\)
+<ol>
+<li>En komposisjon av morfier er en morfi.
+</li>
+<li>En påstand er bevisbar hvis og bare hvis det finnes en morfi fra et aksiom til påstanden.
+</li></ol>
+</li>
+<li>En påstand er <strong>usann</strong> dersom \(\neg P\) er bevisbar.
+</li>
+<li>\(\Log\) har en <strong>motsigelse</strong> dersom \(P \wedge \neg P\) er bevisbar.
+<ol>
+<li>Fra motsigelser kan enhver påstand utledes.
+</li>
+<li>\(\Log\) har en motsigelse dersom \(\Log\) er ekvivalent til den trivielle kategorien hvor objektene er den trivielle påstanden og morfiene er \(\id_\emptyset\). Den trivielle kategorien:
+<div class="diagram">
+<img class="dg" src="diagrams/d2.svg" width="85" alt="Diagram">
+</div>
+</li></ol>
+</li>
+<li>\(\Log\) er <strong>konsistent</strong> dersom det ikke forekommer motsigelser.
+</li>
+<li>Enhver påstand impliserer seg selv; \(X \to X\) er et diagram for alle objekter \(X.\) \(\Log\) har identitetsmorfier \(\text{id}_X\) for objekter \(X\). Identitetsmorfien er en høyre- og venstreinvers.
+</li>
+<li>\(\Log\) har et terminalobjekt.
+<ol>
+<li>Et terminalobjekt er et objekt som avbildes fra alle objekter.
+</li>
+<li>Den trivielle påstanden \(\emptyset\) er i \(\Log\).
+</li>
+<li>Alle påstander impliserer den trivielle påstanden.
+</li>
+<li>\(\emptyset\) er et terminalobjekt.
+</li></ol>
+</li>
+<li>\(\Log\) har et initialobjekt hvis og bare hvis det er komplett.
+<ol>
+<li>Et initialobjekt er et objekt som avbilder på alle andre objekter.
+</li>
+<li>Et logisk system er <strong>komplett</strong> dersom alle påstander er bevisbare.
+</li>
+<li>Alle bevisbare påstander deduseres fra den trivielle påstanden.
+</li>
+<li>En påstand deduseres fra den trivielle påstanden hvis og bare hvis \(\emptyset \to X\) er en morfi.
+</li></ol>
+</li></ol>
+</li>
+<li>Et andreordens bevis i \(\Log\):
+<figure class="fig">
+<div class="sub">
+<ul class="lbl">
+<li data-l="0.">\(\vdash A\)
+</li>
+<li data-l="1.">\(A \to B\)
+</li>
+<li data-l="2.">\(B \to C\)
+</li>
+<li data-l="3.">\((A \to B) \wedge (B \to C) \vdash A \to C\)
+</li>
+<li data-l="4.">\(A \wedge (A \to C) \vdash C\)
+</li></ul>
+</div>
+<div class="sub">
+<img class="dg" src="diagrams/d3.svg" width="215" alt="Diagram">
+</div>
+</figure>
+<ol>
+<li>Steg 3 er en metapåstand. Den beviser en morfi og ikke et objekt.
+</li></ol>
+</li>
+<li>Inferens krever eksistensen av 2-morfier.
+<ol>
+<li>Inferens deduserer sannhet for implikasjoner, det vil si morfier.
+</li>
+<li>2-morfien er nødvendig for å verifisere at implikasjonen \(A \to C\) er den som kommer fra \((A \to B) \wedge (B \to C)\) (og ikke en annen).
+</li>
+<li>Inverterbare 2-morfier er på formen:
+<div class="diagram">
+<img class="dg" src="diagrams/d4.svg" width="138" alt="Diagram">
+</div>
+</li>
+<li>Et (fullstendig) bevis kan ikke formuleres i en 1-kategori.
+</li></ol>
+</li>
+<li>Et tredjeordens bevis i \(\Log\):
+<figure class="fig">
+<div class="sub">
+<ul class="lbl">
+<li data-l="0.">\(\vdash A\)
+</li>
+<li data-l="1.">\(A \to B\)
+</li>
+<li data-l="2.">\(B \to C\)
+</li>
+<li data-l="3.">\(C \to D\)
+</li>
+<li data-l="4.">\((A \to B) \wedge (B \to C) \vdash A \to C\)
+</li>
+<li data-l="5.">\((A \to C) \wedge (C \to D) \vdash A \to D\)
+</li>
+<li data-l="6.">\(A \wedge (A \to D) \vdash D\)
+</li></ul>
+</div>
+<div class="sub">
+<img class="dg" src="diagrams/d5.svg" width="304" alt="Diagram">
+</div>
+</figure>
+<ol>
+<li>I beviset har man et valg om å følge veien fra 5 eller utføre:
+\[\begin{array}{l} 5^*.\ (B \to C) \wedge (C \to D) \vdash B \to D \\ 6^*.\ (A \to B) \wedge (B \to D) \vdash A \to D \\ 7^*.\ A \wedge (A \to D) \vdash D. \end{array}\]
+</li>
+<li>At disse på bevisene leder til samme deduksjon (er veldefinerte) krevers eksistensen av en (invertibel) 3-morfi.
+</li></ol>
+</li></ol>
+</li>
+<li>Logiske systemer er \((\infty,2)\)-kategorier.
+<ol>
+<li>En \((\infty, 1)\)-kategori er simplisiell mengde som tilfredstiller svake Kan-utvidelser. En \(\infty\)-kategori forkortes som en \(\infty\)-kategori.
+<ol>
+<li>En simplisiell mengde er et objekt i funktorkategorien \(\textbf{Fun}(\Delta^{\text{op}}, \textbf{Set}).\)
+<ol>
+<li>\(\Delta\) er kategorien med objekter lineært ornede mengder \[\Delta^n= \{0, 1, \hdots, n-1\}\] for alle \(n \in \mathbb{N}\) og en morfi fra \(\Delta^m\) til \(\Delta^n\) er ikke-avtagende funksjoner.
+</li>
+<li>Det \(i\)-te hornet \(\Lambda^n_i := \Delta^{\text{op}} \to \textbf{Set}\) er definert ved
+\[\Lambda^n_i[m] := \{\alpha \in \text{Hom}_{\Delta}([m], [n]) : [n] \not\subseteq \alpha(m) \cup \{i\}\}.\]
+<figure class="fig">
+<div class="sub">
+<img class="dg" src="diagrams/d6.svg" width="168" alt="Diagram">
+</div>
+<div class="sub">
+<img class="dg" src="diagrams/d7.svg" width="168" alt="Diagram">
+</div>
+<div class="sub">
+<img class="dg" src="diagrams/d8.svg" width="168" alt="Diagram">
+</div>
+</figure>
+</li>
+<li>\(\textbf{Set}\) er kategorien av mengder med inklusjon.
+</li>
+<li>En simplisiell mengde \(S\) tilfredstiller svake Kan-utvidelser dersom det for enhver morfi \(\Lambda^n_i \to S\) finnes utvidelse \(\Delta^n \to S\) for alle \(0 &lt; i &lt; n,\).
+</li></ol>
+</li></ol>
+</li>
+<li>Enhver \((\infty,1)\)-kategori er et formelt system.
+</li>
+<li>\((\infty,2)\)-kategorier kan defineres som kategorien av alle \((\infty,1)\)-kategorier.
+<ol>
+<li>\((\infty,2)\)-kategori kan tenkes på som \((\infty,1)\)-kategorier der \(2\)-morfiene ikke nødvendigvis er inverterbare.
+</li></ol>
+</li>
+<li>\(\Log\) er en \((\infty,2)\)-kategori.
+</li>
+<li>En påstand \(X\) er bevisbar dersom
+<div class="diagram">
+<img class="dg" src="diagrams/d9.svg" width="133" alt="Diagram">
+</div>
+er et diagram i \(\Log\).
+<ol>
+<li>En påstand er sann hvis og bare hvis den infererer identitetsmorfien \(\id_\emptyset\).
+</li>
+<li>En inferens er en <em>homotopi</em>.
+<ol>
+<li>En homotopi mellom \(n-\)morifer \(f,g\) er en \((n+1)\)-morfi \(h\) slik at \(h \circ f = g.\)
+</li></ol>
+</li></ol>
+</li>
+<li>Ethvert logisk system er isomorfe/ekvivalente til \(\Log.\)
+<ol>
+<li>Sanne påstander er homotope til \(\emptyset.\)
+</li></ol>
+</li></ol>
+</li>
+<li>Formelle systemer må formuleres innenfor et rammeverk av et formelt system.
+<ol>
+<li>Et slikt rammeverk er selv et formelt system.
+</li></ol>
+</li></ol>
+    <p class="foot"><a class="button" href="index.html">← Erindringer</a></p>
+  </div>
+</main>
+</body>
+</html>

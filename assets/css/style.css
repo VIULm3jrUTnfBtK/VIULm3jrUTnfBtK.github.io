@@ -265,3 +265,52 @@
 
   /* En side med dato trenger ikke den vanlige streken i tillegg */
   time + .rule { display: none; }
+
+
+  /* ---- Konseptene ---- */
+  .section-title {
+    position: relative;
+    margin: 0 0 1.75rem;
+    padding-top: 1.25rem;
+    font-size: clamp(2.5rem, 9vw, 3.5rem);
+    font-weight: 500;
+    line-height: 1;
+    letter-spacing: -0.015em;
+  }
+
+  .section-title::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 4rem;
+    height: 3px;
+    background: var(--fg);
+  }
+
+  .entry { column-gap: 1.25rem; padding-block: 1.75rem; }
+  .entry:first-child { border-top: 0; padding-top: 0.5rem; }
+
+  .entry .number {
+    font-size: 2.25rem;
+    font-weight: 400;
+    line-height: 1;
+    color: rgba(30, 30, 30, 0.45);
+  }
+
+  .entry h3 {
+    margin: 0;
+    font-size: 1.75rem;
+    font-weight: 600;
+    line-height: 1.2;
+    text-wrap: balance;
+  }
+
+  .entry time { margin-top: 0.35rem; color: rgba(30, 30, 30, 0.75); }
+  .entry p { margin-top: 0.85rem; }
+  .entry p + p { margin-top: 0.6rem; }
+
+  @media (max-width: 480px) {
+    .entry .number { font-size: 1.75rem; }
+    .entry:first-child { padding-top: 0; }
+  }

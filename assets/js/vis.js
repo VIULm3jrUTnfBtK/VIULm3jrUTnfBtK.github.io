@@ -1,4 +1,4 @@
-// Bygger knappene og innleggene på forsiden fra innhold.js. Du trenger ikke endre denne.
+// Bygger knappene (innhold.js) og konseptene (konsepter.js) på forsiden. Du trenger ikke endre denne.
 (function () {
   var MAANEDER = ["januar", "februar", "mars", "april", "mai", "juni", "juli", "august",
                   "september", "oktober", "november", "desember"];
@@ -25,24 +25,26 @@
   });
   if (!nav.children.length) nav.hidden = true;
 
-  var liste = document.getElementById("innlegg");
-  var innlegg = typeof INNLEGG !== "undefined" ? INNLEGG : [];
-  if (!innlegg.length) { liste.closest("main").hidden = true; return; }
+  var liste = document.getElementById("konsepter");
+  var konsepter = typeof KONSEPTER !== "undefined" ? KONSEPTER : [];
+  if (!konsepter.length) { liste.closest("main").hidden = true; return; }
 
-  innlegg.forEach(function (i, index) {
+  konsepter.forEach(function (k, index) {
     var artikkel = el("article", "entry");
-    artikkel.appendChild(el("div", "number", String(i.nr || innlegg.length - index)));
+    artikkel.appendChild(el("div", "number", String(k.nr || konsepter.length - index)));
     var innhold = el("div");
-    innhold.appendChild(el("h2", "", i.tittel));
-    if (i.dato) {
-      var t = el("time", "", dato(i.dato));
-      t.setAttribute("datetime", i.dato);
+    innhold.appendChild(el("h3", "", k.tittel));
+    if (k.dato) {
+      var t = el("time", "", dato(k.dato));
+      t.setAttribute("datetime", k.dato);
       innhold.appendChild(t);
     }
-    if (i.tekst) innhold.appendChild(el("p", "", i.tekst));
-    if (i.lenke) {
+    [].concat(k.tekst || []).forEach(function (avsnitt) {
+      innhold.appendChild(el("p", "", avsnitt));
+    });
+    if (k.lenke) {
       var a = el("a", "button", "Les mer");
-      a.href = i.lenke;
+      a.href = k.lenke;
       innhold.appendChild(a);
     }
     artikkel.appendChild(innhold);
